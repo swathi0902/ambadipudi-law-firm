@@ -65,6 +65,7 @@ section{padding:4rem 5%}
 
 .reveal{opacity:0;transform:translateY(30px);transition:opacity .7s cubic-bezier(.2,.8,.2,1),transform .7s cubic-bezier(.2,.8,.2,1)}
 .reveal.in{opacity:1;transform:translateY(0)}
+noscript ~ .reveal, .reveal{pointer-events:auto}
 
 .grid{display:grid;gap:1.2rem;grid-template-columns:repeat(4,1fr)}
 .grid.two{grid-template-columns:repeat(2,1fr)}
