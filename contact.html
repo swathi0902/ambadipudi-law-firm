@@ -12,11 +12,7 @@
 
 <header>
   <div class="logo-mark">
-    <svg viewBox="0 0 60 48" xmlns="http://www.w3.org/2000/svg">
-      <text x="30" y="36" text-anchor="middle" font-family="Georgia, serif" font-size="34" font-weight="600" fill="#6e1423">ALF</text>
-      <rect x="4" y="42" width="52" height="2" fill="#b8863b"/>
-    </svg>
-    <div class="brand-text"><b>Ambadipudi Law Firm</b><span>Advocates, Hyderabad</span></div>
+    <img src="logo.png" alt="Ambadipudi Law Firm logo" class="logo-img">
   </div>
   <nav><ul>
     <li><a href="index.html">Home</a></li>
@@ -27,15 +23,17 @@
 </header>
 
 <section class="hero">
-  <div class="eyebrow">Contact</div>
-  <h1>Let's discuss your matter.</h1>
-  <div class="arch"></div>
-  <div class="rating-badge"><b>4.2 ★</b> · 36 Google Reviews</div>
+  <div>
+    <div class="eyebrow">Contact</div>
+    <h1>Let's discuss your matter.</h1>
+    <p class="lede">Reach out for an initial consultation.</p>
+  </div>
+  <div class="hero-side"><div class="rating-badge">4.2 ★ · 36 Google Reviews</div></div>
 </section>
 
 <section style="padding-top:0">
   <div class="contact-grid">
-    <div>
+    <div class="contact-info">
       <div class="info-item">
         <h4>Office Address</h4>
         <p>301, Srirang Hemanth Golden Towers,<br>Shivam Rd, above HDFC Bank,<br>Indraprasth Colony, DD Colony, Amberpet,<br>Hyderabad, Telangana 500007</p>
@@ -52,14 +50,17 @@
         <h4>Hours</h4>
         <p>Open daily from 9:00 AM<br>(Hours may vary on public holidays)</p>
       </div>
+      <div class="img-frame" style="margin-top:1rem"><img src="img-doc.svg" alt="Legal documentation"></div>
     </div>
+    <div class="contact-form-wrap">
     <form>
       <div><label for="name">Name</label><input id="name" type="text" required></div>
       <div><label for="email">Email</label><input id="email" type="email" required></div>
       <div><label for="phone">Phone</label><input id="phone" type="tel"></div>
       <div><label for="message">Message</label><textarea id="message" rows="5" required></textarea></div>
-      <button type="submit" class="btn gold" style="align-self:flex-start">Send Message</button>
+      <button type="submit" class="btn solid" style="align-self:flex-start">Send Message</button>
     </form>
+    </div>
   </div>
 </section>
 
