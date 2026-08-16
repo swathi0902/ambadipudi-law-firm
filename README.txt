@@ -1,19 +1,14 @@
-# Ambadipudi Law Firm — Animated Netlify-ready static site
+# Ambadipudi Law Firm — GitHub-ready standalone site
 
-This version includes restrained premium animations:
-- Hero page-load reveal
-- Scroll-triggered section reveals
-- Staggered service/review/news cards
-- Animated statistics counters
-- Image reveal and hover zoom
-- Card hover elevation
-- Header blur/shadow on scroll
-- Subtle dark-section ambient motion
-- Button and floating-action hover effects
-- Reduced-motion accessibility support
+All visual images are embedded directly inside `index.html` as base64 data URIs.
 
-## Deploy to Netlify
-1. Unzip this folder.
-2. In Netlify choose **Add new site → Deploy manually**.
-3. Drag the entire unzipped folder into the deploy area.
-4. No build command or publish directory is required.
+You only need to upload:
+- `index.html`
+- `styles.css`
+
+There is no `assets` folder and no external image dependency.
+
+## GitHub → Netlify
+Upload both files to the root of your connected GitHub repository. Commit the changes. Netlify should automatically redeploy from the repository.
+
+No build command is required.
