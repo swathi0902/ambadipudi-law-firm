@@ -1,14 +1,11 @@
-# Ambadipudi Law Firm — GitHub-ready standalone site
+# Ambadipudi Law Firm — logo-fixed GitHub/Netlify version
 
-All visual images are embedded directly inside `index.html` as base64 data URIs.
+The supplied ALF logo has been embedded directly into `index.html`.
+The header CSS was adjusted so the complete logo and the words
+“AMBADIPUDI LAW FIRM” remain visible without clipping.
 
-You only need to upload:
-- `index.html`
-- `styles.css`
+Upload these files to the root of the connected GitHub repository:
+- index.html
+- styles.css
 
-There is no `assets` folder and no external image dependency.
-
-## GitHub → Netlify
-Upload both files to the root of your connected GitHub repository. Commit the changes. Netlify should automatically redeploy from the repository.
-
-No build command is required.
+No assets folder is required.
