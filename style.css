@@ -4,6 +4,9 @@
   --paper:#ffffff;
   --grey:#86868b;
   --panel:#eeecf7;
+  --grey1:#f4f3f8;
+  --grey2:#e9e7f0;
+  --grey3:#dcdae5;
   --accent1:#1e2a5e;
   --accent2:#3d4f91;
   --gradient:linear-gradient(135deg,var(--accent1),var(--accent2));
@@ -127,4 +130,96 @@ input:focus,textarea:focus{outline:2px solid var(--accent1);background:#fff}
   .quotes{grid-template-columns:1fr}
   .contact-grid{grid-template-columns:1fr}
   .band{margin:0;border-radius:0}
+}
+
+/* Map */
+.map-link{display:block;cursor:pointer}
+.map-embed{position:relative;border-radius:24px;overflow:hidden;height:360px;background:var(--panel);cursor:pointer}
+.map-embed iframe{pointer-events:none}
+.map-overlay{
+  position:absolute;bottom:1.2rem;right:1.2rem;background:var(--ink);color:#fff;
+  padding:.7rem 1.3rem;border-radius:100px;font-size:.88rem;font-weight:600;
+}
+
+/* Footer */
+footer{padding:2.5rem 5%;background:var(--grey1);
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:2rem;font-size:.88rem;color:var(--ink-soft)}
+.footer-links{display:flex;flex-wrap:wrap;gap:1.4rem}
+.footer-links a{color:var(--ink-soft);transition:.2s}
+.footer-links a:hover{color:var(--ink)}
+.footer-col div:first-child{font-weight:700;color:var(--ink);margin-bottom:.3rem}
+
+/* News */
+.news-card{padding:1.6rem;border-radius:18px;background:var(--grey2)}
+.news-date{font-size:.78rem;letter-spacing:.05em;text-transform:uppercase;color:var(--grey);font-weight:700;margin-bottom:.5rem}
+.news-card h3{font-family:var(--sans);font-size:1.05rem;font-weight:600;margin-bottom:.4rem}
+.news-card p{font-size:.9rem;color:var(--ink-soft)}
+
+/* Services accordion */
+.svc-tags span{cursor:pointer}
+.svc-detail{
+  display:none;margin-top:1rem;padding:1.2rem 1.4rem;border-radius:14px;background:var(--grey1);
+  font-size:.92rem;color:var(--ink-soft);
+}
+.svc-detail.open{display:block}
+
+/* Login/signup */
+.auth-wrap{max-width:440px;margin:0 auto;padding:2.5rem;border-radius:24px;background:var(--grey1)}
+.auth-tabs{display:flex;gap:.5rem;margin-bottom:1.6rem}
+.auth-tabs button{flex:1;padding:.7rem;border-radius:12px;background:var(--grey2);border:none;font-weight:600;cursor:pointer;font-family:var(--sans)}
+.auth-tabs button.active{background:var(--ink);color:#fff}
+.field-error{color:#b91c1c;font-size:.82rem;margin-top:.3rem;display:none}
+.field-ok{color:#15803d;font-size:.82rem;margin-top:.3rem;display:none}
+.notice-box{padding:1rem 1.2rem;border-radius:12px;background:var(--grey2);font-size:.88rem;color:var(--ink-soft);margin-bottom:1.4rem}
+
+/* WhatsApp floating button */
+.whatsapp-float{
+  position:fixed;bottom:20px;right:20px;z-index:200;
+  width:48px;height:48px;border-radius:50%;background:#25D366;
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 6px 18px rgba(0,0,0,.25);transition:transform .25s;
+}
+.whatsapp-float:hover{transform:scale(1.08)}
+.whatsapp-float svg{width:24px;height:24px}
+
+/* Know Your Rights */
+.rights-card{padding:1.8rem;border-radius:20px;background:var(--grey2)}
+.rights-card h3{font-family:var(--sans);font-size:1.1rem;font-weight:700;margin-bottom:.6rem}
+.rights-card p{font-size:.92rem;color:var(--ink-soft)}
+
+/* Chatbot widget */
+.chat-toggle{
+  position:fixed;bottom:20px;right:78px;z-index:200;
+  width:48px;height:48px;border-radius:50%;background:var(--ink);color:#fff;
+  display:flex;align-items:center;justify-content:center;border:none;cursor:pointer;
+  box-shadow:0 6px 18px rgba(0,0,0,.25);transition:transform .25s;
+}
+.chat-toggle:hover{transform:scale(1.08)}
+.chat-toggle svg{width:26px;height:26px}
+.chat-window{
+  position:fixed;bottom:78px;right:20px;z-index:200;width:320px;max-width:88vw;height:420px;
+  background:#fff;border-radius:20px;box-shadow:0 20px 50px rgba(0,0,0,.25);
+  display:none;flex-direction:column;overflow:hidden;
+}
+.chat-window.open{display:flex}
+.chat-head{background:var(--ink);color:#fff;padding:1rem 1.2rem;font-weight:700;font-size:.95rem}
+.chat-head span{display:block;font-weight:400;font-size:.78rem;color:#c7c7cc;margin-top:.2rem}
+.chat-body{flex:1;overflow-y:auto;padding:1rem;display:flex;flex-direction:column;gap:.7rem;background:var(--grey1)}
+.chat-msg{max-width:82%;padding:.65rem .9rem;border-radius:14px;font-size:.86rem;line-height:1.4}
+.chat-msg.bot{background:var(--grey2);align-self:flex-start;border-bottom-left-radius:4px}
+.chat-msg.user{background:var(--ink);color:#fff;align-self:flex-end;border-bottom-right-radius:4px}
+.chat-quick{display:flex;flex-wrap:wrap;gap:.4rem;padding:0 1rem .8rem}
+.chat-quick button{
+  font-size:.76rem;padding:.4rem .7rem;border-radius:100px;border:1px solid var(--grey3);
+  background:#fff;cursor:pointer;font-family:var(--sans);color:var(--ink-soft);
+}
+.chat-quick button:hover{background:var(--grey2)}
+.chat-input-row{display:flex;border-top:1px solid var(--grey3)}
+.chat-input-row input{flex:1;border:none;padding:.8rem 1rem;font-size:.86rem;font-family:var(--sans)}
+.chat-input-row input:focus{outline:none}
+.chat-input-row button{background:var(--ink);color:#fff;border:none;padding:0 1.1rem;cursor:pointer;font-weight:600}
+@media(max-width:800px){
+  .whatsapp-float{bottom:14px;right:14px}
+  .chat-toggle{bottom:14px;right:68px}
+  .chat-window{bottom:70px;right:14px}
 }
