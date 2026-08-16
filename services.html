@@ -11,13 +11,15 @@
 <body>
 
 <header>
-  <div class="logo-mark">
+  <a href="index.html" class="logo-mark">
     <img src="logo.png" alt="Ambadipudi Law Firm logo" class="logo-img">
-  </div>
+  </a>
   <nav><ul>
     <li><a href="index.html">Home</a></li>
     <li><a href="about.html">About</a></li>
     <li><a href="services.html" class="active">Services</a></li>
+    <li><a href="rights.html">Know Your Rights</a></li>
+    <li><a href="login.html">Login</a></li>
     <li><a href="contact.html">Contact</a></li>
   </ul></nav>
 </header>
@@ -31,8 +33,6 @@
   <div class="hero-side">40+ practice areas across six categories of law.</div>
 </section>
 
-</section>
-
 <div class="reveal img-row" style="grid-template-columns:repeat(3,1fr)">
   <div class="img-frame"><img src="https://images.unsplash.com/photo-1618771623063-6c3faa854a61?w=800&auto=format&fit=crop&q=80" alt="Legal documentation"></div>
   <div class="img-frame"><img src="https://images.unsplash.com/photo-1589391886645-d51941baf7fb?w=800&auto=format&fit=crop&q=80" alt="Scales of justice"></div>
@@ -44,55 +44,61 @@
   <div class="svc-category">
     <h3>Property &amp; Civil</h3>
     <div class="svc-tags">
-      <span>Property Lawyers</span><span>Agricultural Lawyers</span><span>Document Verification</span>
-      <span>Civil Lawyers</span><span>Cheque Bounce Cases</span><span>Debt Recovery</span><span>Defamation</span>
+      <span onclick="showSvc(this,'Property Lawyers')">Property Lawyers</span><span onclick="showSvc(this,'Agricultural Lawyers')">Agricultural Lawyers</span><span onclick="showSvc(this,'Document Verification')">Document Verification</span>
+      <span onclick="showSvc(this,'Civil Lawyers')">Civil Lawyers</span><span onclick="showSvc(this,'Cheque Bounce Cases')">Cheque Bounce Cases</span><span onclick="showSvc(this,'Debt Recovery')">Debt Recovery</span><span onclick="showSvc(this,'Defamation')">Defamation</span>
     </div>
+    <div class="svc-detail" id="svcdetail1"></div>
   </div>
 
   <div class="svc-category">
     <h3>Family &amp; Personal</h3>
     <div class="svc-tags">
-      <span>Family Disputes</span><span>Divorce Lawyers</span><span>Child Custody</span>
-      <span>Alternative Dispute Resolution</span><span>Power of Attorney</span>
+      <span onclick="showSvc(this,'Family Disputes')">Family Disputes</span><span onclick="showSvc(this,'Divorce Lawyers')">Divorce Lawyers</span><span onclick="showSvc(this,'Child Custody')">Child Custody</span>
+      <span onclick="showSvc(this,'Alternative Dispute Resolution')">Alternative Dispute Resolution</span><span onclick="showSvc(this,'Power of Attorney')">Power of Attorney</span>
     </div>
+    <div class="svc-detail" id="svcdetail2"></div>
   </div>
 
   <div class="svc-category">
     <h3>Criminal &amp; Court Practice</h3>
     <div class="svc-tags">
-      <span>Criminal Lawyers</span><span>Anticipatory Bail</span><span>High Court</span><span>Supreme Court</span>
-      <span>Traffic Violation &amp; RTO</span>
+      <span onclick="showSvc(this,'Criminal Lawyers')">Criminal Lawyers</span><span onclick="showSvc(this,'Anticipatory Bail')">Anticipatory Bail</span><span onclick="showSvc(this,'High Court')">High Court</span><span onclick="showSvc(this,'Supreme Court')">Supreme Court</span>
+      <span onclick="showSvc(this,'Traffic Violation &amp; RTO')">Traffic Violation &amp; RTO</span>
     </div>
+    <div class="svc-detail" id="svcdetail3"></div>
   </div>
 
   <div class="svc-category">
     <h3>Corporate &amp; Business</h3>
     <div class="svc-tags">
-      <span>Corporate Lawyers</span><span>Business Lawyers</span><span>Mergers &amp; Acquisitions</span>
-      <span>Banking &amp; Finance</span><span>Capital Market &amp; Securities</span><span>Import &amp; Export</span>
-      <span>Franchise Lawyers</span><span>Antitrust &amp; Competition</span><span>Central Excise &amp; Customs</span>
+      <span onclick="showSvc(this,'Corporate Lawyers')">Corporate Lawyers</span><span onclick="showSvc(this,'Business Lawyers')">Business Lawyers</span><span onclick="showSvc(this,'Mergers &amp; Acquisitions')">Mergers &amp; Acquisitions</span>
+      <span onclick="showSvc(this,'Banking &amp; Finance')">Banking &amp; Finance</span><span onclick="showSvc(this,'Capital Market &amp; Securities')">Capital Market &amp; Securities</span><span onclick="showSvc(this,'Import &amp; Export')">Import &amp; Export</span>
+      <span onclick="showSvc(this,'Franchise Lawyers')">Franchise Lawyers</span><span onclick="showSvc(this,'Antitrust &amp; Competition')">Antitrust &amp; Competition</span><span onclick="showSvc(this,'Central Excise &amp; Customs')">Central Excise &amp; Customs</span>
     </div>
+    <div class="svc-detail" id="svcdetail4"></div>
   </div>
 
   <div class="svc-category">
     <h3>Specialized Practice</h3>
     <div class="svc-tags">
-      <span>Arbitration</span><span>Intellectual Property Rights</span><span>Copyright, Patent &amp; Trademark</span>
-      <span>Human Rights</span><span>Immigration</span><span>International Law</span><span>Insurance &amp; Accident Claims</span>
-      <span>Environmental Lawyers</span><span>Aviation Lawyers</span><span>Media Lawyers</span>
-      <span>Entertainment &amp; Censor Board</span><span>Education Lawyers</span><span>Railway Lawyers</span>
-      <span>Animal Rights &amp; Protection</span><span>Sexual Harassment</span>
+      <span onclick="showSvc(this,'Arbitration')">Arbitration</span><span onclick="showSvc(this,'Intellectual Property Rights')">Intellectual Property Rights</span><span onclick="showSvc(this,'Copyright, Patent &amp; Trademark')">Copyright, Patent &amp; Trademark</span>
+      <span onclick="showSvc(this,'Human Rights')">Human Rights</span><span onclick="showSvc(this,'Immigration')">Immigration</span><span onclick="showSvc(this,'International Law')">International Law</span><span onclick="showSvc(this,'Insurance &amp; Accident Claims')">Insurance &amp; Accident Claims</span>
+      <span onclick="showSvc(this,'Environmental Lawyers')">Environmental Lawyers</span><span onclick="showSvc(this,'Aviation Lawyers')">Aviation Lawyers</span><span onclick="showSvc(this,'Media Lawyers')">Media Lawyers</span>
+      <span onclick="showSvc(this,'Entertainment &amp; Censor Board')">Entertainment &amp; Censor Board</span><span onclick="showSvc(this,'Education Lawyers')">Education Lawyers</span><span onclick="showSvc(this,'Railway Lawyers')">Railway Lawyers</span>
+      <span onclick="showSvc(this,'Animal Rights &amp; Protection')">Animal Rights &amp; Protection</span><span onclick="showSvc(this,'Sexual Harassment')">Sexual Harassment</span>
     </div>
+    <div class="svc-detail" id="svcdetail5"></div>
   </div>
 
   <div class="svc-category">
     <h3>Corporate Advisory</h3>
     <div class="svc-tags">
-      <span>Industrial &amp; Labour Lawyers</span><span>Labour &amp; Employee Benefit</span><span>Service Matters</span>
-      <span>Service Tax</span><span>Taxation Consultants</span><span>Charitable Trust, Society &amp; NGO</span>
-      <span>Stock Market Lawyers</span><span>Trade &amp; Industrial Dispute</span><span>Venture Capital</span>
-      <span>Government Lawyers</span><span>Legal Consultants</span><span>Retainership Consultants</span>
+      <span onclick="showSvc(this,'Industrial &amp; Labour Lawyers')">Industrial &amp; Labour Lawyers</span><span onclick="showSvc(this,'Labour &amp; Employee Benefit')">Labour &amp; Employee Benefit</span><span onclick="showSvc(this,'Service Matters')">Service Matters</span>
+      <span onclick="showSvc(this,'Service Tax')">Service Tax</span><span onclick="showSvc(this,'Taxation Consultants')">Taxation Consultants</span><span onclick="showSvc(this,'Charitable Trust, Society &amp; NGO')">Charitable Trust, Society &amp; NGO</span>
+      <span onclick="showSvc(this,'Stock Market Lawyers')">Stock Market Lawyers</span><span onclick="showSvc(this,'Trade &amp; Industrial Dispute')">Trade &amp; Industrial Dispute</span><span onclick="showSvc(this,'Venture Capital')">Venture Capital</span>
+      <span onclick="showSvc(this,'Government Lawyers')">Government Lawyers</span><span onclick="showSvc(this,'Legal Consultants')">Legal Consultants</span><span onclick="showSvc(this,'Retainership Consultants')">Retainership Consultants</span>
     </div>
+    <div class="svc-detail" id="svcdetail6"></div>
   </div>
 
 </section>
@@ -103,11 +109,61 @@
   <a href="contact.html" class="btn solid">Contact Us</a>
 </section>
 
+<section class="reveal" style="padding-bottom:0">
+  <div class="section-title">Find Us</div>
+  <a href="https://www.google.com/maps/search/?api=1&query=Ambadipudi+Law+Firm+Amberpet+Hyderabad" target="_blank" rel="noopener" class="map-link">
+    <div class="map-embed">
+      <iframe
+        src="https://www.google.com/maps?q=Srirang+Hemanth+Golden+Towers+Amberpet+Hyderabad+500007&output=embed"
+        width="100%" height="100%" style="border:0" loading="lazy"></iframe>
+      <div class="map-overlay">Open in Google Maps →</div>
+    </div>
+  </a>
+</section>
+
+
 <footer>
-  <div>© 2026 Ambadipudi Law Firm · 301, Srirang Hemanth Golden Towers, Amberpet, Hyderabad</div>
-  <div><a href="contact.html">Get in touch →</a></div>
+  <div class="footer-col">
+    <div>© 2026 Ambadipudi Law Firm</div>
+    <div>301, Srirang Hemanth Golden Towers, Amberpet, Hyderabad</div>
+  </div>
+  <div class="footer-links">
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="rights.html">Know Your Rights</a>
+    <a href="contact.html">Contact Us</a>
+    <a href="terms.html">Terms &amp; Conditions</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="login.html">Client Login</a>
+  </div>
 </footer>
 
+
 <script src="animate.js"></script>
+<a class="whatsapp-float" href="https://wa.me/919849131651?text=Hi%2C%20I%27d%20like%20to%20get%20in%20touch%20with%20Ambadipudi%20Law%20Firm." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" fill="white"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.29-1.39a9.9 9.9 0 0 0 4.75 1.21h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.5 2 12.04 2zm0 18.09h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.22 8.22 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.26-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23zm4.52-6.17c-.25-.12-1.47-.73-1.7-.81-.23-.08-.4-.12-.56.12-.17.25-.65.81-.79.97-.15.17-.29.19-.54.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.7-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.42.08-.17.04-.31-.02-.44-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.87.85-.87 2.08 0 1.22.89 2.4 1.02 2.57.12.17 1.75 2.67 4.24 3.75.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.17-.48-.29z"/></svg>
+</a>
+
+<button class="chat-toggle" onclick="toggleChat()" aria-label="Chat with us">
+  <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+</button>
+<div class="chat-window" id="chatWindow">
+  <div class="chat-head">Ambadipudi Law Firm<span>Ask a quick question</span></div>
+  <div class="chat-body" id="chatBody">
+    <div class="chat-msg bot">Hi! I can help with basic questions about the firm — office hours, location, services, fees, or booking a consultation. What would you like to know?</div>
+  </div>
+  <div class="chat-quick">
+    <button onclick="askChat('hours')">Office hours</button>
+    <button onclick="askChat('location')">Location</button>
+    <button onclick="askChat('services')">Services</button>
+    <button onclick="askChat('fees')">Fees</button>
+    <button onclick="askChat('book')">Book consultation</button>
+  </div>
+  <div class="chat-input-row">
+    <input type="text" id="chatInput" placeholder="Type your question..." onkeydown="if(event.key==='Enter')sendChat()">
+    <button onclick="sendChat()">Send</button>
+  </div>
+</div>
+
 </body>
 </html>
