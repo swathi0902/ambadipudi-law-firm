@@ -1,11 +1,8 @@
-# Ambadipudi Law Firm — logo-fixed GitHub/Netlify version
+# Ambadipudi Law Firm — final logo fix
 
-The supplied ALF logo has been embedded directly into `index.html`.
-The header CSS was adjusted so the complete logo and the words
-“AMBADIPUDI LAW FIRM” remain visible without clipping.
+This version fixes the ALF logo being clipped, especially the final **F**.
+The logo is embedded directly in `index.html`, and the header uses a fixed
+non-shrinking logo area so the complete ALF wordmark remains visible.
 
-Upload these files to the root of the connected GitHub repository:
-- index.html
-- styles.css
-
-No assets folder is required.
+Upload `index.html` and `styles.css` to the root of your GitHub repository.
+Netlify will redeploy automatically if the repository is connected.

@@ -249,3 +249,114 @@
   .site-header .brand{width:180px;min-width:180px;height:66px}
   .site-header .brand img{width:175px;height:62px;max-width:175px;max-height:62px}
 }
+
+/* ===== FINAL ALF LOGO FIX ===== */
+.site-header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:24px;
+  min-height:124px;
+  height:124px;
+  padding:10px 5%;
+  overflow:visible;
+}
+
+.site-header .brand{
+  flex:0 0 300px !important;
+  width:300px !important;
+  min-width:300px !important;
+  max-width:300px !important;
+  height:104px !important;
+  display:flex !important;
+  align-items:center !important;
+  justify-content:flex-start !important;
+  overflow:visible !important;
+  flex-shrink:0 !important;
+}
+
+.site-header .brand img{
+  display:block !important;
+  width:290px !important;
+  height:104px !important;
+  min-width:290px !important;
+  max-width:290px !important;
+  min-height:104px !important;
+  max-height:104px !important;
+  object-fit:contain !important;
+  object-position:center left !important;
+  margin:0 !important;
+  padding:0 !important;
+  border:0 !important;
+  background:#fff !important;
+}
+
+/* Keep navigation from forcing the logo to shrink. */
+.site-header nav{
+  flex:1 1 auto;
+  min-width:0;
+  justify-content:flex-end;
+  gap:26px;
+}
+
+@media(max-width:1200px){
+  .site-header{gap:14px}
+  .site-header .brand{
+    flex-basis:250px !important;
+    width:250px !important;
+    min-width:250px !important;
+    max-width:250px !important;
+  }
+  .site-header .brand img{
+    width:240px !important;
+    min-width:240px !important;
+    max-width:240px !important;
+  }
+  .site-header nav{gap:17px}
+}
+
+@media(max-width:900px){
+  .site-header{
+    min-height:90px;
+    height:90px;
+    padding:7px 5%;
+  }
+  .site-header .brand{
+    flex-basis:210px !important;
+    width:210px !important;
+    min-width:210px !important;
+    max-width:210px !important;
+    height:76px !important;
+  }
+  .site-header .brand img{
+    width:205px !important;
+    min-width:205px !important;
+    max-width:205px !important;
+    height:76px !important;
+    min-height:76px !important;
+    max-height:76px !important;
+  }
+}
+
+@media(max-width:800px){
+  .site-header{
+    min-height:82px;
+    height:82px;
+    padding:6px 5%;
+  }
+  .site-header .brand{
+    flex-basis:190px !important;
+    width:190px !important;
+    min-width:190px !important;
+    max-width:190px !important;
+    height:66px !important;
+  }
+  .site-header .brand img{
+    width:185px !important;
+    min-width:185px !important;
+    max-width:185px !important;
+    height:66px !important;
+    min-height:66px !important;
+    max-height:66px !important;
+  }
+}
